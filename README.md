@@ -53,7 +53,7 @@ Provider APIs may still receive requests required to fetch your usage, using the
 To install from a local VSIX:
 
 ```powershell
-code --install-extension usage-dock-0.1.5.vsix
+code --install-extension usage-dock-0.1.7.vsix
 ```
 
 ## Settings
@@ -65,6 +65,7 @@ UsageDock refreshes on open by default to keep the sidebar updated. You can cust
   "usagedock.autoRefresh.enabled": false,
   "usagedock.autoRefresh.intervalMinutes": 15,
   "usagedock.refreshOnOpen": true,
+  "usagedock.theme": "dark",
   "usagedock.statusBar.enabled": true,
   "usagedock.antigravity.enabled": true,
   "usagedock.ollama.url": "http://localhost:11434",
@@ -77,6 +78,7 @@ UsageDock refreshes on open by default to keep the sidebar updated. You can cust
 | `usagedock.autoRefresh.enabled` | `false` | Refresh usage on a timer. |
 | `usagedock.autoRefresh.intervalMinutes` | `15` | Auto-refresh interval. Supported values: `5`, `10`, `15`, `30`, `60`. |
 | `usagedock.refreshOnOpen` | `true` | Refresh when the UsageDock sidebar view opens. |
+| `usagedock.theme` | `dark` | Color theme for the sidebar panel. Options: `dark`, `light`, `auto` (follows VS Code theme). |
 | `usagedock.statusBar.enabled` | `true` | Show UsageDock in the VS Code status bar. |
 | `usagedock.antigravity.enabled` | `true` | Show Antigravity model quota tracking. |
 | `usagedock.ollama.url` | `http://localhost:11434` | Ollama server URL. Use a remote URL for cloud-hosted Ollama. |
