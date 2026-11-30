@@ -53,7 +53,7 @@ Provider APIs may still receive requests required to fetch your usage, using the
 To install from a local VSIX:
 
 ```powershell
-code --install-extension usage-dock-0.1.6.vsix
+code --install-extension usage-dock-0.1.7.vsix
 ```
 
 ## Settings

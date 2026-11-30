@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.7
+
+### Provider Icons
+- Cursor, Codex, Windsurf, and Antigravity now show their real brand PNG icons instead of inline SVG paths.
+- Updated Content-Security-Policy to allow `img-src` from the VS Code webview resource origin so provider icons load correctly.
+
+### Bug Fixes
+- Fixed spinning refresh animation: previously the entire button container rotated; now only the SVG icon inside spins.
+
 ## 0.1.6
 
 ### Color Theme Support
